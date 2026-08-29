@@ -50,9 +50,9 @@ Diseñar e implementar un programa independiente en Java aplicando Programación
 
 
 
-\## Enlace al Video de Sustentación
 
-<a href="\[https://drive.google.com/file/d/1XXAZxTu6vMW1S9wzEpNsidm\_nvBI4ESk/view?usp=sharing]
+## Enlace al Video de Sustentación
+(https://drive.google.com/file/d/1XXAZxTu6vMW1S9wzEpNsidm_nvBI4ESk/view)
 
 
 
@@ -94,7 +94,7 @@ git commit -m "docs: Adicion de README con objetivo, capturas organizadas y enla
 
 git branch -M main
 
-git remote add origin https://github.com/johnatanecheverri-gif/EA1\_ManipulacionVectores.git
+git remote add origin (https://github.com/johnatanecheverri-gif/EA1_ManipulacionVectores.git)
 
 git push -f origin main
 
